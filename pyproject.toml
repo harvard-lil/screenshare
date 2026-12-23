@@ -6,6 +6,10 @@ dependencies = [
     "django>=5.2,<6",
     "channels>=4.1.0,<5",
     "channels-redis>=4.2.0,<5",
+    # channels-redis 4.3 (the newest) breaks on redis-py 8: an idle channel-layer
+    # receive raises "Timeout reading from" after 5 s, so every websocket
+    # consumer crashes and reconnects. Lift once channels-redis supports 8.
+    "redis>=5,<8",
     "django-extensions>=3.2.3,<5",
     "django-environ>=0.11.2,<1",
     "requests",

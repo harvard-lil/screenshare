@@ -32,7 +32,7 @@ The web process needs neither.
 
 In production, this system runs on AWS ECS, defined in
 [lil-terraform](https://github.com/harvard-lil/lil-terraform) under
-`screenshare/`. Pushes to `develop` build the `Dockerfile` and deploy
+`screenshare/`. Pushes to `main` build the `Dockerfile` and deploy
 it through `.github/workflows/deploy.yml`. The display is served at
 `https://screenshare.lil.tools/` through a Cloudflare Tunnel, where a
 Cloudflare rule admits only LILspace addresses, and to people on LIL's
